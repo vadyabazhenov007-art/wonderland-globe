@@ -1,5 +1,7 @@
 # Wonderland — an interactive Christmas snow globe
 
+**Live:** https://vadyabazhenov007-art.github.io/wonderland-globe/
+
 A single-page Three.js experience: a hand-blown glass globe on a turned walnut and brass pedestal, holding a tiny North Pole village with a waving Santa, a snow-laden cottage with candle-lit windows, a twinkling fir, a snowman and gifts.
 
 ## Run locally
